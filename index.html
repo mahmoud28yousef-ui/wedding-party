@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>دعوة حفل زفاف | Ahmed & Sara</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Amiri, Aref Ruqaa, Cairo, and Great Vibes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Elegant Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FAF6F0',
+                        champagne: '#F2E8DC',
+                        burgundy: '#7A2E3F',
+                        dustyRose: '#B86B77',
+                        softBlush: '#E8C5C8',
+                        gold: '#C5A059',
+                        goldLight: '#DFC388',
+                        goldDark: '#9A7836',
+                        charcoal: '#2C2420'
+                    },
+                    fontFamily: {
+                        amiri: ['Amiri', 'serif'],
+                        ruqaa: ['Aref Ruqaa', 'serif'],
+                        cairo: ['Cairo', 'sans-serif'],
+                        vibes: ['Great Vibes', 'cursive']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Styles & Animations */
+        :root {
+            --ivory: #FAF6F0;
+            --burgundy: #7A2E3F;
+            --gold: #C5A059;
+            --dusty-rose: #B86B77;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--ivory);
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--ivory);
+            color: #2C2420;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Subtle Damask / Silk Texture Pattern */
+        .luxury-bg {
+            background-color: #FAF6F0;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(197, 160, 89, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 80% 80%, rgba(122, 46, 63, 0.06) 0%, transparent 45%),
+                radial-gradient(rgba(197, 160, 89, 0.12) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 28px 28px;
+        }
+
+        /* Gold Shimmer Text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #9A7836 0%, #DFC388 35%, #C5A059 65%, #8A6828 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+
+        /* Wax Seal Pulse & Glow */
+        .wax-seal {
+            background: radial-gradient(circle at 30% 30%, #DFC388, #C5A059 55%, #8E6B28 100%);
+            box-shadow: 
+                0 10px 25px rgba(122, 46, 63, 0.35),
+                inset 0 2px 5px rgba(255, 255, 255, 0.6),
+                inset 0 -4px 8px rgba(90, 65, 20, 0.6);
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+        }
+
+        .wax-seal:hover {
+            transform: scale(1.07);
+            box-shadow: 
+                0 15px 35px rgba(197, 160, 89, 0.55),
+                inset 0 2px 6px rgba(255, 255, 255, 0.8);
+        }
+
+        .wax-seal:active {
+            transform: scale(0.96);
+        }
+
+        /* Envelope Gate Transition */
+        #envelope-overlay {
+            transition: opacity 1.1s ease-in-out, transform 1.2s cubic-bezier(0.77, 0, 0.175, 1), visibility 1.2s;
+        }
+
+        #envelope-overlay.opened {
+            opacity: 0;
+            transform: scale(1.08);
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Ornate Double Border Card */
+        .ornate-card {
+            background: rgba(255, 253, 249, 0.88);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(197, 160, 89, 0.45);
+            box-shadow: 0 20px 50px rgba(122, 46, 63, 0.08);
+            position: relative;
+        }
+
+        .ornate-card::before {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            border-radius: inherit;
+            pointer-events: none;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.9s ease-out, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Rotating Vinyl / Music Button */
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .music-spinning {
+            animation: spinSlow 8s linear infinite;
+        }
+
+        /* Equalizer Bars */
+        .eq-bar {
+            width: 3px;
+            background-color: #FAF6F0;
+            border-radius: 2px;
+            transition: height 0.2s ease;
+        }
+        .playing .eq-bar:nth-child(1) { animation: eq 0.8s ease-in-out infinite alternate; }
+        .playing .eq-bar:nth-child(2) { animation: eq 0.6s ease-in-out 0.2s infinite alternate; }
+        .playing .eq-bar:nth-child(3) { animation: eq 0.9s ease-in-out 0.4s infinite alternate; }
+
+        @keyframes eq {
+            0% { height: 4px; }
+            100% { height: 14px; }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="luxury-bg selection:bg-burgundy selection:text-ivory">
+
+    <!-- Falling Rose Petals Canvas (Always on top softly without blocking clicks) -->
+    <canvas id="petals-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+    <!-- Floating Ambient Music Controller -->
+    <div id="music-control-wrapper" class="fixed bottom-5 left-5 z-50 flex items-center gap-2 opacity-0 transition-opacity duration-700">
+        <button id="music-toggle-btn" onclick="toggleMusic()" aria-label="تشغيل أو إيقاف الموسيقى"
+            class="group flex items-center gap-2.5 bg-burgundy/95 hover:bg-burgundy text-ivory border border-gold/60 rounded-full px-3.5 py-2.5 shadow-xl backdrop-blur-md transition-all duration-300">
+            <div id="music-disc" class="w-8 h-8 rounded-full bg-gradient-to-tr from-goldDark via-gold to-goldLight flex items-center justify-center text-burgundy shadow-inner">
+                <i class="fa-solid fa-music text-xs"></i>
+            </div>
+            <div id="eq-bars" class="flex items-end gap-0.5 h-3.5">
+                <span class="eq-bar h-1.5"></span>
+                <span class="eq-bar h-2.5"></span>
+                <span class="eq-bar h-1"></span>
+            </div>
+            <span id="music-status-text" class="text-xs font-cairo font-semibold pl-1">موسيقى هادئة</span>
+        </button>
+    </div>
+
+    <!-- Custom Toast Notification (Replaces alert) -->
+    <div id="toast-box" class="fixed top-6 left-1/2 -translate-x-1/2 z-50 bg-burgundy text-ivory border border-gold px-6 py-3 rounded-full shadow-2xl text-sm font-cairo flex items-center gap-2.5 opacity-0 pointer-events-none transition-all duration-300 transform -translate-y-4">
+        <i class="fa-solid fa-heart text-goldLight"></i>
+        <span id="toast-message">تم الحفظ بنجاح</span>
+    </div>
+
+    <!-- =========================================================
+         OPENING ENVELOPE / LUXURY GATE OVERLAY
+    ========================================================== -->
+    <div id="envelope-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#2A1218] via-[#4A1C28] to-[#230E14] text-ivory">
+        <!-- Decorative Corner Frames -->
+        <div class="absolute inset-4 sm:inset-8 border border-gold/30 rounded-3xl pointer-events-none"></div>
+        <div class="absolute inset-6 sm:inset-10 border border-gold/15 rounded-2xl pointer-events-none"></div>
+
+        <!-- Top Arabic Ornament -->
+        <div class="mb-4 text-goldLight/90">
+            <svg class="w-28 h-10 mx-auto" viewBox="0 0 120 40" fill="none">
+                <path d="M60 5C50 18 30 22 10 20C30 24 48 28 60 36C72 28 90 24 110 20C90 22 70 18 60 5Z" stroke="currentColor" stroke-width="1.2" fill="rgba(197,160,89,0.15)"/>
+                <circle cx="60" cy="20" r="3" fill="currentColor"/>
+            </svg>
+        </div>
+
+        <p class="font-amiri text-goldLight text-lg sm:text-xl tracking-wide mb-2">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+        <h2 class="font-ruqaa text-2xl sm:text-4xl text-ivory mb-6">دعوة حفل زفاف</h2>
+
+        <!-- Couple Monogram on Envelope -->
+        <div class="my-2">
+            <p class="font-vibes text-5xl sm:text-6xl gold-gradient-text py-2 px-4">Ahmed & Sara</p>
+            <p class="font-amiri text-xl sm:text-2xl text-softBlush mt-1">أحمد & سارة</p>
+        </div>
+
+        <p class="text-ivory/75 text-xs sm:text-sm font-cairo max-w-xs mx-auto mt-3 mb-8 leading-relaxed">
+            يسعدنا ويشرفنا دعوتكم لمشاركتنا فرحة العمر في ليلة تكتمل فيها السعادة بحضوركم
+        </p>
+
+        <!-- Interactive Gold Wax Seal Button -->
+        <button id="open-invitation-btn" onclick="openInvitation()" class="group relative flex flex-col items-center focus:outline-none">
+            <div class="wax-seal w-24 h-24 sm:w-28 sm:h-28 rounded-full flex flex-col items-center justify-center border-2 border-goldLight/80 cursor-pointer relative">
+                <!-- Inner Ring -->
+                <div class="absolute inset-1.5 rounded-full border border-burgundy/30"></div>
+                <span class="font-vibes text-2xl sm:text-3xl text-burgundy font-bold tracking-wider">A & S</span>
+                <span class="text-[11px] font-cairo font-bold text-burgundy/90 mt-0.5">افتح الدعوة</span>
+            </div>
+            <span class="mt-4 text-xs text-goldLight/90 font-cairo animate-pulse flex items-center gap-1.5">
+                <i class="fa-solid fa-hand-pointer"></i>
+                <span>اضغط على الختم الذهبي لفتح الدعوة</span>
+            </span>
+        </button>
+    </div>
+
+    <!-- =========================================================
+         MAIN INVITATION CONTENT
+    ========================================================== -->
+    <main id="main-content" class="relative z-10 max-w-2xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+
+        <!-- 1. HERO & QURANIC VERSE CARD -->
+        <section class="ornate-card rounded-3xl p-6 sm:p-10 text-center overflow-hidden">
+            <!-- Top Floral Corner SVG -->
+            <div class="flex justify-center mb-4">
+                <svg class="w-40 h-12 text-gold" viewBox="0 0 200 50" fill="none">
+                    <path d="M100 8 C85 22, 55 26, 20 25 C55 28, 82 32, 100 44 C118 32, 145 28, 180 25 C145 26, 115 22, 100 8 Z" stroke="currentColor" stroke-width="1.2" fill="rgba(197,160,89,0.1)"/>
+                    <circle cx="100" cy="25" r="4" fill="#7A2E3F"/>
+                    <circle cx="70" cy="25" r="2" fill="currentColor"/>
+                    <circle cx="130" cy="25" r="2" fill="currentColor"/>
+                </svg>
+            </div>
+
+            <!-- Invitation Header Badge -->
+            <div class="inline-block px-5 py-1.5 rounded-full bg-burgundy/10 border border-burgundy/25 text-burgundy font-cairo font-bold text-xs sm:text-sm mb-6">
+                ✨ دعوة حفل زفاف ✨
+            </div>
+
+            <!-- Quranic Verse Box -->
+            <div class="bg-gradient-to-b from-champagne/70 to-ivory/90 border border-gold/40 rounded-2xl p-5 sm:p-6 mb-8 shadow-sm relative">
+                <p class="font-amiri text-burgundy text-base sm:text-lg mb-2 font-bold">﴿ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴾</p>
+                <blockquote class="font-amiri text-xl sm:text-2xl md:text-[26px] text-charcoal leading-loose font-bold">
+                    "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً"
+                </blockquote>
+                <p class="font-amiri text-goldDark text-sm sm:text-base mt-2">— صدق الله العظيم (سورة الروم - آية 21) —</p>
+            </div>
+
+            <!-- Couple Names Display -->
+            <div class="my-6 space-y-2">
+                <p class="text-xs sm:text-sm text-dustyRose font-cairo font-semibold tracking-wider">يتشرف العروسان بدعوتكم لحضور حفل زفافهما</p>
+                
+                <!-- English Calligraphy Names -->
+                <h1 class="font-vibes text-5xl sm:text-7xl gold-gradient-text py-2 leading-tight drop-shadow-sm">
+                    Ahmed &amp; Sara
+                </h1>
+
+                <!-- Arabic Calligraphy Names -->
+                <div class="flex items-center justify-center gap-4 pt-1">
+                    <span class="font-ruqaa text-3xl sm:text-4xl text-burgundy">أحمد</span>
+                    <span class="w-9 h-9 rounded-full bg-burgundy/10 border border-gold/50 flex items-center justify-center text-burgundy text-sm">
+                        <i class="fa-solid fa-heart"></i>
+                    </span>
+                    <span class="font-ruqaa text-3xl sm:text-4xl text-burgundy">سارة</span>
+                </div>
+            </div>
+
+            <!-- Ornamental Divider -->
+            <div class="flex items-center justify-center gap-3 my-6">
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-gold to-transparent"></span>
+                <i class="fa-solid fa-rings-wedding text-gold text-sm"></i>
+                <span class="w-2 h-2 rotate-45 bg-burgundy"></span>
+                <span class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-gold to-transparent"></span>
+            </div>
+
+            <!-- Warm Invitation Message -->
+            <p class="font-amiri text-lg sm:text-xl text-charcoal/90 leading-relaxed max-w-lg mx-auto">
+                تكتمل فرحتنا وتزدان ليلتنا بهجةً وسروراً بتشريفكم وحضوركم الكريم، لنحتفل معاً ببداية أجمل فصول حياتنا.
+            </p>
+        </section>
+
+        <!-- 2. DATE & COUNTDOWN TIMER CARD -->
+        <section class="ornate-card rounded-3xl p-6 sm:p-9 text-center reveal-item">
+            <div class="inline-flex items-center gap-2 text-burgundy font-cairo font-bold text-sm sm:text-base mb-4">
+                <i class="fa-regular fa-calendar-check text-gold"></i>
+                <span>موعد الحفل</span>
+            </div>
+
+            <!-- Highlighted Date Banner -->
+            <div class="bg-burgundy text-ivory rounded-2xl p-5 sm:p-6 shadow-lg border border-gold/50 mb-7">
+                <p class="font-cairo text-goldLight text-sm sm:text-base font-semibold mb-1">بمشيئة الله تعالى</p>
+                <h2 class="font-amiri text-3xl sm:text-4xl font-bold tracking-wide text-ivory">
+                    يوم الجمعة ١١ ديسمبر ٢٠٢٦
+                </h2>
+                <div class="mt-3 inline-flex items-center gap-3 bg-ivory/10 px-4 py-1.5 rounded-full text-xs sm:text-sm font-cairo text-champagne">
+                    <span><i class="fa-regular fa-calendar ml-1 text-goldLight"></i> 11 / 12 / 2026</span>
+                    <span>•</span>
+                    <span><i class="fa-regular fa-clock ml-1 text-goldLight"></i> الساعة ٨:٠٠ مساءً</span>
+                </div>
+            </div>
+
+            <!-- Live Countdown -->
+            <p class="text-xs sm:text-sm font-cairo text-charcoal/75 mb-4 font-semibold">العد التنازلي لليلة العمر</p>
+            <div id="countdown-grid" class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto" dir="ltr">
+                <div class="bg-ivory border border-gold/40 rounded-2xl p-3 sm:p-4 shadow-sm">
+                    <span id="cd-days" class="block font-cairo text-2xl sm:text-3xl font-bold text-burgundy">00</span>
+                    <span class="text-[11px] sm:text-xs font-cairo text-dustyRose font-semibold">يوم</span>
+                </div>
+                <div class="bg-ivory border border-gold/40 rounded-2xl p-3 sm:p-4 shadow-sm">
+                    <span id="cd-hours" class="block font-cairo text-2xl sm:text-3xl font-bold text-burgundy">00</span>
+                    <span class="text-[11px] sm:text-xs font-cairo text-dustyRose font-semibold">ساعة</span>
+                </div>
+                <div class="bg-ivory border border-gold/40 rounded-2xl p-3 sm:p-4 shadow-sm">
+                    <span id="cd-minutes" class="block font-cairo text-2xl sm:text-3xl font-bold text-burgundy">00</span>
+                    <span class="text-[11px] sm:text-xs font-cairo text-dustyRose font-semibold">دقيقة</span>
+                </div>
+                <div class="bg-ivory border border-gold/40 rounded-2xl p-3 sm:p-4 shadow-sm">
+                    <span id="cd-seconds" class="block font-cairo text-2xl sm:text-3xl font-bold text-goldDark">00</span>
+                    <span class="text-[11px] sm:text-xs font-cairo text-dustyRose font-semibold">ثانية</span>
+                </div>
+            </div>
+
+            <!-- Add to Calendar Button -->
+            <div class="mt-6">
+                <button onclick="downloadCalendarEvent()" class="inline-flex items-center gap-2 text-xs sm:text-sm font-cairo font-semibold text-burgundy hover:text-goldDark bg-champagne/80 hover:bg-champagne border border-gold/40 px-5 py-2.5 rounded-full transition-all">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>إضافة الموعد إلى التقويم</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. VENUE & LOCATION CARD (قاعة إيروس) -->
+        <section class="ornate-card rounded-3xl p-6 sm:p-9 text-center reveal-item">
+            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-burgundy/10 border border-gold/50 flex items-center justify-center text-burgundy text-xl">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <h3 class="font-cairo text-sm font-bold text-dustyRose mb-1">مكان الاحتفال</h3>
+            <h2 class="font-ruqaa text-3xl sm:text-4xl text-burgundy mb-2">قاعة إيروس</h2>
+            <p class="font-cairo text-sm sm:text-base text-charcoal/80 mb-6">
+                Eros Wedding Hall — في انتظار تشريفكم بكل حب وسرور
+            </p>
+
+            <!-- Interactive Map Card Preview -->
+            <div class="relative rounded-2xl overflow-hidden border border-gold/40 bg-champagne/50 p-5 mb-6">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-center sm:text-right">
+                        <p class="font-cairo font-bold text-burgundy text-base">قاعة إيروس للأفراح والمناسبات</p>
+                        <p class="font-cairo text-xs text-charcoal/70 mt-1">اضغط على الزر لفتح الاتجاهات مباشرة عبر خرائط جوجل</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=قاعة+ايروس" target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-burgundy to-[#96384D] hover:from-[#652433] hover:to-burgundy text-ivory font-cairo font-bold text-sm px-6 py-3.5 rounded-xl shadow-lg border border-gold/40 transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-map-location-dot text-goldLight"></i>
+                        <span>عرض الموقع على الخريطة</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Evening Schedule Timeline -->
+            <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-2 border-t border-gold/25 text-center">
+                <div class="p-2">
+                    <i class="fa-solid fa-champagne-glasses text-gold text-lg mb-1"></i>
+                    <p class="font-cairo font-bold text-xs sm:text-sm text-burgundy">استقبال الضيوف</p>
+                    <p class="font-cairo text-[11px] text-charcoal/70">٨:٠٠ مساءً</p>
+                </div>
+                <div class="p-2 border-x border-gold/20">
+                    <i class="fa-solid fa-heart text-burgundy text-lg mb-1"></i>
+                    <p class="font-cairo font-bold text-xs sm:text-sm text-burgundy">زفة العروسين</p>
+                    <p class="font-cairo text-[11px] text-charcoal/70">٩:٠٠ مساءً</p>
+                </div>
+                <div class="p-2">
+                    <i class="fa-solid fa-music text-gold text-lg mb-1"></i>
+                    <p class="font-cairo font-bold text-xs sm:text-sm text-burgundy">الاحتفال والعشاء</p>
+                    <p class="font-cairo text-[11px] text-charcoal/70">١٠:٠٠ مساءً</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. RSVP & GUEST WISHES BOOK -->
+        <section class="ornate-card rounded-3xl p-6 sm:p-9 reveal-item">
+            <div class="text-center mb-6">
+                <span class="text-gold text-lg"><i class="fa-solid fa-feather-pointed"></i></span>
+                <h2 class="font-ruqaa text-2xl sm:text-3xl text-burgundy mt-1">تأكيد الحضور وكلمة تهنئة</h2>
+                <p class="font-cairo text-xs sm:text-sm text-charcoal/75 mt-1">يسعدنا تأكيد حضوركم وترك ذكرى جميلة للعروسين</p>
+            </div>
+
+            <form id="rsvp-form" onsubmit="handleRSVPSubmit(event)" class="space-y-4">
+                <div>
+                    <label for="guest-name" class="block font-cairo text-xs sm:text-sm font-bold text-burgundy mb-1.5">الاسم الكريم</label>
+                    <input type="text" id="guest-name" required placeholder="اكتب اسمك هنا..."
+                        class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 focus:border-burgundy focus:outline-none font-cairo text-sm text-charcoal transition-colors">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="attendance" value="سأحضر بكل سرور" checked class="peer sr-only">
+                        <div class="text-center py-3 px-2 rounded-xl border border-gold/40 bg-ivory peer-checked:bg-burgundy peer-checked:text-ivory peer-checked:border-burgundy font-cairo text-xs sm:text-sm font-semibold transition-all">
+                            <i class="fa-solid fa-check ml-1"></i> سأحضر بكل سرور
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="attendance" value="أعتذر مع خالص التهاني" class="peer sr-only">
+                        <div class="text-center py-3 px-2 rounded-xl border border-gold/40 bg-ivory peer-checked:bg-dustyRose peer-checked:text-ivory peer-checked:border-dustyRose font-cairo text-xs sm:text-sm font-semibold transition-all">
+                            <i class="fa-solid fa-heart ml-1"></i> أبارك لكم عن بُعد
+                        </div>
+                    </label>
+                </div>
+
+                <div>
+                    <label for="guest-wish" class="block font-cairo text-xs sm:text-sm font-bold text-burgundy mb-1.5">رسالة تهنئة للعروسين (أحمد وسارة)</label>
+                    <textarea id="guest-wish" rows="3" required placeholder="اكتب دعوة أو تهنئة من القلب..."
+                        class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/40 focus:border-burgundy focus:outline-none font-cairo text-sm text-charcoal transition-colors"></textarea>
+                </div>
+
+                <button type="submit"
+                    class="w-full py-3.5 rounded-xl bg-gradient-to-r from-goldDark via-gold to-goldDark hover:opacity-95 text-ivory font-cairo font-bold text-sm sm:text-base shadow-md transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>إرسال التهنئة عبر واتساب</span>
+                </button>
+            </form>
+
+            <!-- Wishes Wall -->
+            <div id="wishes-list" class="mt-7 pt-6 border-t border-gold/25 space-y-3 max-h-64 overflow-y-auto pr-1">
+                <!-- Default Sample Wish -->
+                <div class="bg-ivory/90 border border-gold/30 rounded-2xl p-4">
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="font-cairo font-bold text-xs sm:text-sm text-burgundy">عائلة العروسين</span>
+                        <span class="text-[10px] bg-burgundy/10 text-burgundy px-2.5 py-0.5 rounded-full font-cairo">مباركة</span>
+                    </div>
+                    <p class="font-amiri text-base text-charcoal/90">بارك الله لكما وبارك عليكما وجمع بينكما في خير، ألف مبروك لأجمل عروسين أحمد وسارة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FOOTER & SHARE -->
+        <footer class="text-center pb-12 pt-2 space-y-4 reveal-item">
+            <button onclick="shareInvitation()" class="inline-flex items-center gap-2 bg-burgundy/10 hover:bg-burgundy hover:text-ivory text-burgundy border border-burgundy/30 px-6 py-2.5 rounded-full font-cairo text-xs sm:text-sm font-bold transition-all">
+                <i class="fa-solid fa-share-nodes"></i>
+                <span>مشاركة رابط الدعوة</span>
+            </button>
+
+            <div class="pt-2">
+                <p class="font-vibes text-3xl text-goldDark">Ahmed &amp; Sara</p>
+                <p class="font-cairo text-xs text-charcoal/60 mt-1">الجمعة ١١ / ١٢ / ٢٠٢٦ • قاعة إيروس</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- =========================================================
+         JAVASCRIPT: FALLING PETALS, AMBIENT MUSIC, COUNTDOWN & UI
+    ========================================================== -->
+    <script>
+        /* ---------------------------------------------------------
+           1. HARMONIOUS FALLING ROSE PETALS ANIMATION (HTML5 Canvas)
+        --------------------------------------------------------- */
+        const canvas = document.getElementById('petals-canvas');
+        const ctx = canvas.getContext('2d');
+        let petals = [];
+        // Palette matched strictly to Ivory, Burgundy, Dusty Rose, Soft Blush & Gold
+        const petalColors = [
+            'rgba(184, 107, 119, 0.55)', // Dusty Rose
+            'rgba(232, 197, 200, 0.70)', // Soft Blush
+            'rgba(122, 46, 63, 0.42)',   // Deep Burgundy
+            'rgba(197, 160, 89, 0.45)',  // Metallic Gold Accent
+            'rgba(217, 155, 165, 0.60)'  // Warm Rose Petal
+        ];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class RosePetal {
+            constructor(initial = false) {
+                this.reset(initial);
+            }
+
+            reset(initial = false) {
+                this.x = Math.random() * canvas.width;
+                this.y = initial ? Math.random() * canvas.height : -30;
+                this.size = Math.random() * 9 + 7; // 7px to 16px
+                this.speedY = Math.random() * 1.1 + 0.55;
+                this.speedX = Math.random() * 0.8 - 0.4;
+                this.swayAmplitude = Math.random() * 1.2 + 0.4;
+                this.swayFrequency = Math.random() * 0.02 + 0.01;
+                this.angle = Math.random() * Math.PI * 2;
+                this.spin = (Math.random() - 0.5) * 0.03;
+                this.flip = Math.random() * Math.PI;
+                this.flipSpeed = Math.random() * 0.03 + 0.01;
+                this.color = petalColors[Math.floor(Math.random() * petalColors.length)];
+            }
+
+            update() {
+                this.y += this.speedY;
+                this.x += this.speedX + Math.sin(this.y * this.swayFrequency) * this.swayAmplitude;
+                this.angle += this.spin;
+                this.flip += this.flipSpeed;
+
+                if (this.y > canvas.height + 30 || this.x < -40 || this.x > canvas.width + 40) {
+                    this.reset(false);
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.angle);
+                // 3D fluttering effect using scaleY
+                ctx.scale(1, Math.abs(Math.cos(this.flip)) * 0.65 + 0.35);
+
+                // Draw realistic organic rose petal silhouette
+                ctx.beginPath();
+                ctx.moveTo(0, -this.size);
+                ctx.bezierCurveTo(
+                    this.size * 0.95, -this.size * 0.8,
+                    this.size * 1.1, this.size * 0.45,
+                    0, this.size
+                );
+                ctx.bezierCurveTo(
+                    -this.size * 1.1, this.size * 0.45,
+                    -this.size * 0.95, -this.size * 0.8,
+                    0, -this.size
+                );
+                ctx.fillStyle = this.color;
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        function initPetals() {
+            const count = window.innerWidth < 640 ? 28 : 45;
+            petals = [];
+            for (let i = 0; i < count; i++) {
+                petals.push(new RosePetal(true));
+            }
+        }
+
+        function animatePetals() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let petal of petals) {
+                petal.update();
+                petal.draw();
+            }
+            requestAnimationFrame(animatePetals);
+        }
+
+        initPetals();
+        animatePetals();
+
+        /* ---------------------------------------------------------
+           2. GENTLE ROMANTIC WEDDING PIANO SYNTHESIZER (Web Audio API)
+              Works 100% offline with soft warm harp/piano harmonics
+        --------------------------------------------------------- */
+        let audioCtx = null;
+        let isPlaying = false;
+        let melodyTimer = null;
+        let noteIndex = 0;
+
+        // Romantic Canon-inspired Gentle Wedding Arpeggio in F Major / D Minor
+        const weddingMelody = [
+            // Measure 1 (F Major)
+            { freq: 349.23, dur: 0.7 }, { freq: 440.00, dur: 0.7 }, { freq: 523.25, dur: 0.7 }, { freq: 659.25, dur: 0.9 },
+            // Measure 2 (C Major)
+            { freq: 329.63, dur: 0.7 }, { freq: 392.00, dur: 0.7 }, { freq: 523.25, dur: 0.7 }, { freq: 587.33, dur: 0.9 },
+            // Measure 3 (D Minor)
+            { freq: 293.66, dur: 0.7 }, { freq: 349.23, dur: 0.7 }, { freq: 440.00, dur: 0.7 }, { freq: 523.25, dur: 0.9 },
+            // Measure 4 (Bb Major -> C Major)
+            { freq: 233.08, dur: 0.7 }, { freq: 349.23, dur: 0.7 }, { freq: 440.00, dur: 0.7 }, { freq: 392.00, dur: 1.1 },
+            // Measure 5 (High Romantic Phrase)
+            { freq: 523.25, dur: 0.75 }, { freq: 587.33, dur: 0.75 }, { freq: 659.25, dur: 0.75 }, { freq: 698.46, dur: 1.1 },
+            { freq: 659.25, dur: 0.75 }, { freq: 587.33, dur: 0.75 }, { freq: 523.25, dur: 0.75 }, { freq: 440.00, dur: 1.2 }
+        ];
+
+        function playGentlePianoNote(freq, duration) {
+            if (!audioCtx || !isPlaying) return;
+
+            const now = audioCtx.currentTime;
+            
+            // Primary soft sine-triangle tone
+            const osc1 = audioCtx.createOscillator();
+            const osc2 = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            const filter = audioCtx.createBiquadFilter();
+
+            osc1.type = 'sine';
+            osc1.frequency.setValueAtTime(freq, now);
+
+            // Subtle warm octave shimmer
+            osc2.type = 'triangle';
+            osc2.frequency.setValueAtTime(freq * 2, now);
+
+            const osc2Gain = audioCtx.createGain();
+            osc2Gain.gain.setValueAtTime(0.06, now);
+
+            // Low-pass filter for velvet warm tone
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(1100, now);
+
+            // Smooth Piano ADSR Envelope
+            gainNode.gain.setValueAtTime(0.0001, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.11, now + 0.08);
+            gainNode.gain.exponentialRampToValueAtTime(0.035, now + duration * 0.6);
+            gainNode.gain.exponentialRampToValueAtTime(0.0001, now + duration + 1.4);
+
+            osc1.connect(filter);
+            osc2.connect(osc2Gain);
+            osc2Gain.connect(filter);
+            filter.connect(gainNode);
+            gainNode.connect(audioCtx.destination);
+
+            osc1.start(now);
+            osc2.start(now);
+            osc1.stop(now + duration + 1.5);
+            osc2.stop(now + duration + 1.5);
+        }
+
+        function scheduleNextNote() {
+            if (!isPlaying) return;
+            const current = weddingMelody[noteIndex % weddingMelody.length];
+            playGentlePianoNote(current.freq, current.dur);
+            noteIndex++;
+            melodyTimer = setTimeout(scheduleNextNote, current.dur * 1000);
+        }
+
+        function startMusic() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContextClass();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            if (!isPlaying) {
+                isPlaying = true;
+                updateMusicUI(true);
+                scheduleNextNote();
+            }
+        }
+
+        function stopMusic() {
+            isPlaying = false;
+            clearTimeout(melodyTimer);
+            updateMusicUI(false);
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                stopMusic();
+            } else {
+                startMusic();
+            }
+        }
+
+        function updateMusicUI(playing) {
+            const disc = document.getElementById('music-disc');
+            const eq = document.getElementById('eq-bars');
+            const label = document.getElementById('music-status-text');
+
+            if (playing) {
+                disc.classList.add('music-spinning');
+                eq.classList.add('playing');
+                label.textContent = 'يعمل الآن';
+            } else {
+                disc.classList.remove('music-spinning');
+                eq.classList.remove('playing');
+                label.textContent = 'تشغيل الموسيقى';
+            }
+        }
+
+        /* ---------------------------------------------------------
+           3. ENVELOPE OPENING & SCROLL REVEAL
+        --------------------------------------------------------- */
+        function openInvitation() {
+            const overlay = document.getElementById('envelope-overlay');
+            const musicWrapper = document.getElementById('music-control-wrapper');
+            
+            overlay.classList.add('opened');
+            musicWrapper.classList.remove('opacity-0');
+            
+            // Start gentle wedding piano upon user gesture
+            startMusic();
+            
+            // Trigger initial reveal checks
+            setTimeout(checkScrollReveal, 400);
+        }
+
+        function checkScrollReveal() {
+            const items = document.querySelectorAll('.reveal-item');
+            const triggerBottom = window.innerHeight * 0.92;
+            items.forEach(item => {
+                const top = item.getBoundingClientRect().top;
+                if (top < triggerBottom) {
+                    item.classList.add('visible');
+                }
+            });
+        }
+        window.addEventListener('scroll', checkScrollReveal);
+
+        /* ---------------------------------------------------------
+           4. LIVE COUNTDOWN TO FRIDAY, DECEMBER 11, 2026 (8:00 PM)
+        --------------------------------------------------------- */
+        const weddingDate = new Date('2026-12-11T20:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const diff = weddingDate - now;
+
+            if (diff <= 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-minutes').textContent = '00';
+                document.getElementById('cd-seconds').textContent = '00';
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        /* ---------------------------------------------------------
+           5. RSVP & GUESTBOOK INTERACTIVITY + TOAST & CALENDAR
+        --------------------------------------------------------- */
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toast.classList.remove('opacity-0', '-translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', '-translate-y-4');
+            }, 3200);
+        }
+
+        function handleRSVPSubmit(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('guest-name');
+            const wishInput = document.getElementById('guest-wish');
+            const attendance = document.querySelector('input[name="attendance"]:checked').value;
+
+            const name = nameInput.value.trim();
+            const wish = wishInput.value.trim();
+            if (!name || !wish) return;
+
+            const wishesList = document.getElementById('wishes-list');
+            const card = document.createElement('div');
+            card.className = 'bg-ivory/95 border border-gold/40 rounded-2xl p-4 transition-all duration-500';
+            
+            const header = document.createElement('div');
+            header.className = 'flex items-center justify-between mb-1';
+            
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'font-cairo font-bold text-xs sm:text-sm text-burgundy';
+            nameSpan.textContent = name;
+
+            const badgeSpan = document.createElement('span');
+            badgeSpan.className = 'text-[10px] bg-gold/20 text-goldDark px-2.5 py-0.5 rounded-full font-cairo font-semibold';
+            badgeSpan.textContent = attendance;
+
+            const bodyP = document.createElement('p');
+            bodyP.className = 'font-amiri text-base text-charcoal/90';
+            bodyP.textContent = wish;
+
+            header.appendChild(nameSpan);
+            header.appendChild(badgeSpan);
+            card.appendChild(header);
+            card.appendChild(bodyP);
+
+            wishesList.prepend(card);
+
+            // Format and send congratulatory message directly to WhatsApp (+201028716564)
+            const whatsappPhone = '201028716564';
+            const formattedMessage =
+                `✨ *تهنئة وتأكيد حضور - زفاف أحمد وسارة* ✨\n\n` +
+                `👤 *الاسم:* ${name}\n` +
+                `💌 *حالة الحضور:* ${attendance}\n` +
+                `💐 *رسالة التهنئة:*\n"${wish}"`;
+
+            const whatsappUrl = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(formattedMessage)}`;
+
+            nameInput.value = '';
+            wishInput.value = '';
+            showToast('جاري تحويلك إلى واتساب لإرسال التهنئة...');
+
+            setTimeout(() => {
+                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+            }, 500);
+        }
+
+        function downloadCalendarEvent() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'BEGIN:VEVENT',
+                'DTSTART:20261211T180000Z',
+                'DTEND:20261211T220000Z',
+                'SUMMARY:حفل زفاف أحمد وسارة | Ahmed & Sara Wedding',
+                'DESCRIPTION:دعوة حفل زفاف أحمد وسارة - قاعة إيروس',
+                'LOCATION:قاعة إيروس',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'Ahmed-and-Sara-Wedding.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast('تم حفظ موعد الفرح في التقويم');
+        }
+
+        function shareInvitation() {
+            const shareText = 'يسعدنا دعوتكم لحضور حفل زفاف أحمد وسارة (Ahmed & Sara) يوم الجمعة ١١ ديسمبر ٢٠٢٦ في قاعة إيروس ✨';
+            if (navigator.share) {
+                navigator.share({
+                    title: 'دعوة حفل زفاف أحمد وسارة',
+                    text: shareText,
+                    url: window.location.href
+                }).catch(() => {});
+            } else {
+                const tempInput = document.createElement('input');
+                tempInput.value = `${shareText} - ${window.location.href}`;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+                showToast('تم نسخ نص ورابط الدعوة لمشاركته');
+            }
+        }
+    </script>
+</body>
+</html>
